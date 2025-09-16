@@ -1,0 +1,51 @@
+/* src/Pages/Form.css */
+.form-container {
+  width: 300px;
+  margin: 4rem auto;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+   position: relative;
+  padding-bottom: 40px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input {
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+form button {
+  padding: 0.8rem;
+  background-color: #334155;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #475569;
+}
+.admin-login-link {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-size: 14px;
+}
+
+.admin-login-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.admin-login-link a:hover {
+  text-decoration: underline;
+}
